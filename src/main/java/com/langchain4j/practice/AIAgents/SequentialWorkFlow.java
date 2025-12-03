@@ -51,6 +51,7 @@ public class SequentialWorkFlow {
     }
 
     public static void main(String[] args) {
+        System.out.println("API_KEY:"+System.getenv("OPENAI_API_KEY"));
         ChatModel chatModel = OpenAiChatModel
                 .builder()
                 .apiKey(System.getenv("OPENAI_API_KEY"))
@@ -72,6 +73,7 @@ public class SequentialWorkFlow {
                 .chatModel(chatModel)
                 .outputKey("story")
                 .build();
+
         NovelWriter novelWriterAgent = AgenticServices
                 .sequenceBuilder(NovelWriter.class)
                 .subAgents(creativeWriter, professionalStoryEditor, styleEditor)
