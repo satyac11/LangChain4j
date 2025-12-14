@@ -1,7 +1,7 @@
 <component name="ProjectRunConfigurationManager">
   <configuration default="false" name="LoopWorkFlow" type="Application" factoryName="Application" nameIsGenerated="true">
     <envs>
-      <env name="OPENAI_API_KEY" />
+      <env name="OPENAI_API_KEY" value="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" />
     </envs>
     <option name="MAIN_CLASS_NAME" value="com.langchain4j.practice.AIAgents.LoopWorkFlow" />
     <module name="LangChain4j" />
