@@ -62,6 +62,8 @@ public class SequentialWorkFlow {
                 .agentBuilder(CreativeWriter.class)
                 .chatModel(chatModel)
                 .outputKey("story")
+                .beforeAgentInvocation(request -> System.out.println("Invoking creative writer with topic name: "+request.inputs().get("topic")))
+                .afterAgentInvocation(response-> System.out.println("creative writer generated this story: "+response.output()))
                 .build();
         ProfessionalStoryEditor professionalStoryEditor = AgenticServices
                 .agentBuilder(ProfessionalStoryEditor.class)
